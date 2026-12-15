@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sri & Ranga Badminton Academy | Badminton coaching in Bangalore</title>
-<meta name="description" content="Sri & Ranga Badminton Academy, Bangalore. Coaching for kids from 4½, juniors (U13, U15, U19), adults and Masters players with co-founders Srinath Chandrasekar and Sri Ranga Rajan. New academy opening soon: register your interest on WhatsApp.">
+<meta name="description" content="Sri & Ranga Badminton Academy, Bangalore. Coaching for kids from 4½, juniors (U13, U15, U19), adults and Masters players with co-founders Srinath Chandrasekar and Sri Ranga Rajan. Our U13, U15, U19 and Masters players have played at State and National tournaments. New academy opening soon: register your interest on WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sri & Ranga Badminton Academy, Bangalore">
 <meta property="og:description" content="Badminton coaching for kids, juniors and adults. New academy opening soon: register your interest.">
@@ -120,7 +120,7 @@ footer a{color:var(--ink)}
 @media(max-width:700px){.hero .panel{background:var(--panel)!important;padding:20px!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important;border:1px solid var(--line)!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Sri & Ranga additions */
-.soon{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--on);background:var(--acc);border-radius:99px;padding:6px 14px;margin-bottom:18px;text-decoration:none}
+.hero .played{margin:18px 0 0;font-size:16px}.hero .played b{color:var(--acc)}.soon{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--on);background:var(--acc);border-radius:99px;padding:6px 14px;margin-bottom:18px;text-decoration:none}
 .soon i{width:8px;height:8px;border-radius:50%;background:var(--on);animation:pulse 1.4s infinite}
 @keyframes pulse{50%{opacity:.25}}
 .coaches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}
@@ -159,7 +159,8 @@ footer a{color:var(--ink)}
     <a class="soon" href="#academy"><i></i>New academy opening soon</a>
     <h1>Fitter players.<br><span>Faster game.</span></h1>
     <p>Sri &amp; Ranga Badminton Academy, Bangalore. Technique, footwork, match play and on-court fitness with co-founders Srinath Chandrasekar and Sri Ranga Rajan, for young starters from 4½ through to U13, U15 and U19 juniors, adults and Masters players.</p>
-    <div class="chips"><span class="chip">Under 13</span><span class="chip">Under 15</span><span class="chip">Under 19</span><span class="chip">Masters</span><span class="chip">State &amp; National tournament prep</span></div>
+    <p class="played"><b>Our players have played at State and National tournaments in:</b></p>
+    <div class="chips"><span class="chip">Under 13</span><span class="chip">Under 15</span><span class="chip">Under 19</span><span class="chip">Masters</span></div>
     <div class="row"><a class="btn wa" data-msg="Hi Coaches, I'd like to book a trial session at Sri & Ranga Badminton Academy." href="https://wa.me/918884858129">Book a trial session</a><a class="btn ghost" href="#academy">Register for the new academy</a></div>
   </div></div>
   <div class="hint"><b>↓</b> Scroll to smash</div>
@@ -221,7 +222,7 @@ Area: " href="https://wa.me/918884858129">Register interest on WhatsApp</a><a cl
         <div><b>Opening</b><span class="ph-tag">Date: to be added</span></div>
         <div><b>Courts</b><span class="ph-tag">Number of courts: to be added</span></div>
         <div><b>Programmes</b><span>Starters · Kids · U13 · U15 · U19 · Adults · Masters</span></div>
-        <div><b>Tournaments</b><span>State &amp; National preparation</span></div>
+        <div><b>Track record</b><span>U13 · U15 · U19 · Masters players at State &amp; Nationals</span></div>
         <div><b>Early sign-ups</b><span class="ph-tag">Offer: to be confirmed</span></div>
       </div>
     </div>
@@ -380,7 +381,7 @@ const batches=[
  {t:'Young starters',a:'Age 4½ and up · new batch',d:['Monday, Wednesday and Thursday','3 to 4 pm','Coordination, movement and team play']},
  {t:'Kids',a:'Age 6 and up',d:['4 days a week','4 to 5 pm or 5 to 6 pm','6 to 7 kids per batch','Progress update every quarter']},
  {t:'Adults',a:'Any level, no experience needed',d:['3 days a week, 1 hour each','Off-peak hours','5 players per batch']},
- {t:'Competitive squad',a:'U13 · U15 · U19 · Masters',d:['For players aiming at State and National tournaments','Tactics, match play and tournament fitness','Starts with the new academy']}
+ {t:'Competitive squad',a:'U13 · U15 · U19 · Masters',d:['Our U13, U15, U19 and Masters players have played at State and National tournaments','Tactics, match play and tournament fitness','Starts with the new academy']}
 ];
 document.getElementById('batchCards').innerHTML=batches.map(b=>`<div class="card"><h3>${b.t}</h3><div class="age">${b.a}</div><ul>${b.d.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn wa" data-msg="Hi Coaches, please share the fees and timings for the ${b.t} batch." href="${wa('')}">Ask for fees on WhatsApp</a></div>`).join('');
 const corners=['Front left','Front right','Side left','Side right','Back left','Back right'];
